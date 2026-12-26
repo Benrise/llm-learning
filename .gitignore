@@ -462,3 +462,17 @@ __pycache__/
 # OpenCover UI analysis results
 OpenCover/
 junit/
+
+# Kestrel homework: local data, model weights and generated caches
+/week_2_hw/data/
+/week_2_hw/checkpoints/
+/week_2_hw/runs/**/*.pt
+/week_2_hw/runs/**/*.tmp
+/week_2_hw/.pytest_cache/
+/week_2_hw/.ruff_cache/
+/week_2_hw/.cache/
+/week_2_hw/.cache-uv/
+/week_2_hw/kestrel-hw.zip
+.DS_Store
+
+# Keep results.json, figures/, runs/*.jsonl and tests/fixtures/*.pt in Git
